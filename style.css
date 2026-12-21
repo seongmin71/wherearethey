@@ -1,0 +1,252 @@
+body {
+    margin: 0;
+    background-color: black;
+    overflow-x: hidden;
+}
+
+.index {
+    position: relative;
+    width: 100vw;
+    height: 56.25vw;
+}
+
+.stage {
+    position: relative;
+    width: 100vw;
+    height: 36vw;
+    margin-top: calc((100vh - 36vw) / 2);
+}
+
+.find a img {
+    transition: filter 0.3s, transform 0.3s;
+}
+
+.bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+a img {
+    transition: filter 0.3s;
+}
+
+a:hover img {
+    filter: brightness(1.6);
+}
+
+.group:hover img {
+    filter: brightness(1.6);
+}
+
+.car_1 { position: absolute; left: 0.0%; top: 64.4%; width: 18.0%; height: 35.7%; }
+.car_2 { position: absolute; left: 17.9%; top: 69.9%; width: 3.1%; height: 5.9%; }
+.car_3 { position: absolute; left: 17.9%; top: 75.7%; width: 6.5%; height: 24.4%; }
+.car_4 { position: absolute; left: 24.3%; top: 83.1%; width: 1.9%; height: 1.1%; }
+.car_5 { position: absolute; left: 24.3%; top: 84.1%; width: 2.3%; height: 16.0%; }
+.car_6 { position: absolute; left: 12.6%; top: 64.4%; width: 5.4%; height: 11.4%; }
+.car_7 { position: absolute; left: 12.0%; top: 69.9%; width: 0.7%; height: 5.9%; }
+.car_8 { position: absolute; left: 6.3%; top: 75.7%; width: 18.1%; height: 24.4%; }
+.door_1 { position: absolute; left: 5.8%; top: 18.3%; width: 0.6%; height: 9.8%; }
+.door_2 { position: absolute; left: 6.3%; top: 18.3%; width: 15.6%; height: 46.2%; }
+.door_3 { position: absolute; left: 17.9%; top: 64.4%; width: 4.0%; height: 5.6%; }
+.door_4 { position: absolute; left: 20.9%; top: 69.9%; width: 1.0%; height: 5.9%; }
+.door_5 { position: absolute; left: 21.8%; top: 0.0%; width: 4.4%; height: 28.1%; }
+.door_6 { position: absolute; left: 26.1%; top: 0.0%; width: 2.2%; height: 80.5%; }
+.door_7 { position: absolute; left: 6.3%; top: 18.3%; width: 13.4%; height: 46.2%; }
+.door_8 { position: absolute; left: 19.6%; top: 18.3%; width: 2.3%; height: 9.8%; }
+.door_9 { position: absolute; left: 6.3%; top: 64.4%; width: 5.8%; height: 11.4%; }
+.door_10 { position: absolute; left: 12.0%; top: 64.4%; width: 0.7%; height: 5.6%; }
+.door_11 { position: absolute; left: 17.9%; top: 64.4%; width: 1.8%; height: 5.6%; }
+.door_12 { position: absolute; left: 21.8%; top: 0.0%; width: 6.5%; height: 68.7%; }
+.fall_1 { position: absolute; left: 52.8%; top: 8.2%; width: 8.0%; height: 12.2%; }
+.fall_2 { position: absolute; left: 49.9%; top: 20.3%; width: 13.6%; height: 19.8%; }
+.fall_3 { position: absolute; left: 47.8%; top: 32.8%; width: 2.2%; height: 7.3%; }
+.fall_4 { position: absolute; left: 52.8%; top: 40.0%; width: 4.0%; height: 28.7%; }
+.fall_5 { position: absolute; left: 52.8%; top: 8.2%; width: 10.7%; height: 50.8%; }
+.fall_6 { position: absolute; left: 49.9%; top: 20.3%; width: 3.0%; height: 19.8%; }
+.fall_7 { position: absolute; left: 65.9%; top: 44.7%; width: 1.1%; height: 4.1%; }
+.fall_8 { position: absolute; left: 67.5%; top: 44.7%; width: 1.1%; height: 2.2%; }
+.fall_9 { position: absolute; left: 52.8%; top: 58.9%; width: 5.7%; height: 9.8%; }
+.fall_10 { position: absolute; left: 52.8%; top: 8.2%; width: 4.0%; height: 12.2%; }
+.fall_11 { position: absolute; left: 58.4%; top: 8.2%; width: 5.1%; height: 12.2%; }
+.fall_12 { position: absolute; left: 58.4%; top: 40.0%; width: 5.1%; height: 19.0%; }
+.fall_13 { position: absolute; left: 55.6%; top: 8.2%; width: 7.9%; height: 31.9%; }
+.littlesnow_1 { position: absolute; left: 83.8%; top: 8.2%; width: 5.8%; height: 40.6%; }
+.littlesnow_2 { position: absolute; left: 89.5%; top: 8.2%; width: 2.4%; height: 24.7%; }
+.littlesnow_3 { position: absolute; left: 83.8%; top: 48.7%; width: 1.2%; height: 8.9%; }
+.littlesnow_4 { position: absolute; left: 83.8%; top: 8.2%; width: 8.1%; height: 24.7%; }
+.littlesnow_5 { position: absolute; left: 94.3%; top: 14.9%; width: 5.8%; height: 18.0%; }
+.littlesnow_6 { position: absolute; left: 83.8%; top: 32.8%; width: 16.3%; height: 24.8%; }
+.littlesnow_7 { position: absolute; left: 97.4%; top: 57.5%; width: 2.5%; height: 11.2%; }
+.littlesnow_8 { position: absolute; left: 99.8%; top: 57.5%; width: 0.3%; height: 1.5%; }
+.stair_1 { position: absolute; left: 0.0%; top: 28.0%; width: 6.4%; height: 36.5%; }
+.stair_2 { position: absolute; left: 0.0%; top: 28.0%; width: 6.4%; height: 52.5%; }
+.stair_3 { position: absolute; left: 19.6%; top: 28.0%; width: 6.6%; height: 42.0%; }
+.stair_4 { position: absolute; left: 20.9%; top: 69.9%; width: 5.3%; height: 5.9%; }
+.stair_5 { position: absolute; left: 24.3%; top: 75.7%; width: 1.9%; height: 7.5%; }
+.stair_6 { position: absolute; left: 28.2%; top: 88.2%; width: 0.9%; height: 5.1%; }
+.stair_7 { position: absolute; left: 31.2%; top: 88.2%; width: 1.2%; height: 2.3%; }
+.stair_8 { position: absolute; left: 32.3%; top: 88.2%; width: 1.4%; height: 5.1%; }
+.stair_9 { position: absolute; left: 36.0%; top: 40.0%; width: 4.7%; height: 35.8%; }
+.stair_10 { position: absolute; left: 44.6%; top: 73.7%; width: 1.1%; height: 2.1%; }
+.stair_11 { position: absolute; left: 36.0%; top: 75.7%; width: 2.0%; height: 1.3%; }
+.under_1 { position: absolute; left: 63.4%; top: 8.2%; width: 5.2%; height: 10.2%; }
+.under_2 { position: absolute; left: 63.4%; top: 18.3%; width: 10.3%; height: 26.5%; }
+.under_3 { position: absolute; left: 73.6%; top: 26.3%; width: 2.6%; height: 22.5%; }
+.under_4 { position: absolute; left: 63.4%; top: 44.7%; width: 2.6%; height: 4.1%; }
+.under_5 { position: absolute; left: 66.9%; top: 44.7%; width: 0.7%; height: 2.2%; }
+.under_6 { position: absolute; left: 68.5%; top: 44.7%; width: 5.2%; height: 4.1%; }
+.under_7 { position: absolute; left: 66.9%; top: 46.8%; width: 1.7%; height: 2.0%; }
+.under_8 { position: absolute; left: 63.4%; top: 48.7%; width: 12.8%; height: 45.9%; }
+.under_9 { position: absolute; left: 63.4%; top: 8.2%; width: 2.6%; height: 86.4%; }
+.under_10 { position: absolute; left: 65.9%; top: 8.2%; width: 2.7%; height: 10.2%; }
+.under_11 { position: absolute; left: 80.7%; top: 8.2%; width: 3.2%; height: 26.0%; }
+.under_12 { position: absolute; left: 65.9%; top: 18.3%; width: 7.8%; height: 15.9%; }
+.under_13 { position: absolute; left: 78.6%; top: 20.3%; width: 2.2%; height: 13.9%; }
+.under_14 { position: absolute; left: 73.6%; top: 26.3%; width: 2.6%; height: 7.9%; }
+.under_15 { position: absolute; left: 65.9%; top: 34.1%; width: 2.7%; height: 10.7%; }
+.under_16 { position: absolute; left: 68.5%; top: 34.1%; width: 15.4%; height: 34.6%; }
+.under_17 { position: absolute; left: 65.9%; top: 48.7%; width: 2.7%; height: 20.0%; }
+.under_18 { position: absolute; left: 65.9%; top: 68.6%; width: 1.7%; height: 1.4%; }
+.under_19 { position: absolute; left: 79.9%; top: 68.6%; width: 4.0%; height: 15.6%; }
+.under_20 { position: absolute; left: 73.6%; top: 83.1%; width: 1.1%; height: 1.1%; }
+.under_21 { position: absolute; left: 65.9%; top: 84.1%; width: 18.0%; height: 10.5%; }
+.under_22 { position: absolute; left: 80.7%; top: 8.2%; width: 3.2%; height: 12.2%; }
+.under_23 { position: absolute; left: 78.6%; top: 20.3%; width: 5.3%; height: 74.3%; }
+.under_24 { position: absolute; left: 65.9%; top: 8.2%; width: 2.7%; height: 36.6%; }
+.under_25 { position: absolute; left: 68.5%; top: 18.3%; width: 5.2%; height: 8.1%; }
+.under_26 { position: absolute; left: 68.5%; top: 26.3%; width: 7.7%; height: 36.0%; }
+.under_27 { position: absolute; left: 65.9%; top: 48.7%; width: 2.7%; height: 17.9%; }
+.under_28 { position: absolute; left: 76.1%; top: 57.5%; width: 3.9%; height: 9.1%; }
+.under_29 { position: absolute; left: 79.9%; top: 57.5%; width: 4.0%; height: 26.7%; }
+.under_30 { position: absolute; left: 68.5%; top: 62.2%; width: 3.9%; height: 4.4%; }
+.under_31 { position: absolute; left: 74.6%; top: 62.2%; width: 1.6%; height: 2.3%; }
+.under_32 { position: absolute; left: 75.2%; top: 64.4%; width: 1.0%; height: 2.2%; }
+.under_33 { position: absolute; left: 65.9%; top: 66.5%; width: 1.1%; height: 3.5%; }
+.water_1 { position: absolute; left: 28.2%; top: 0.0%; width: 6.7%; height: 36.3%; }
+.water_2 { position: absolute; left: 28.2%; top: 36.2%; width: 0.9%; height: 39.6%; }
+.water_3 { position: absolute; left: 29.0%; top: 36.2%; width: 11.0%; height: 52.1%; }
+.water_4 { position: absolute; left: 39.9%; top: 52.2%; width: 1.5%; height: 41.1%; }
+.water_5 { position: absolute; left: 28.2%; top: 76.9%; width: 0.9%; height: 11.4%; }
+.water_6 { position: absolute; left: 29.0%; top: 88.2%; width: 2.3%; height: 5.1%; }
+.water_7 { position: absolute; left: 33.6%; top: 88.2%; width: 6.4%; height: 2.3%; }
+.water_8 { position: absolute; left: 31.2%; top: 90.4%; width: 1.2%; height: 2.9%; }
+.water_9 { position: absolute; left: 33.6%; top: 90.4%; width: 3.1%; height: 2.9%; }
+.water_10 { position: absolute; left: 37.9%; top: 90.4%; width: 2.1%; height: 2.9%; }
+.water_11 { position: absolute; left: 28.2%; top: 0.0%; width: 0.9%; height: 75.8%; }
+.water_12 { position: absolute; left: 29.0%; top: 0.0%; width: 5.9%; height: 88.3%; }
+.water_13 { position: absolute; left: 45.6%; top: 18.3%; width: 4.4%; height: 14.6%; }
+.water_14 { position: absolute; left: 49.9%; top: 18.3%; width: 3.0%; height: 2.1%; }
+.water_15 { position: absolute; left: 45.6%; top: 32.8%; width: 2.3%; height: 7.3%; }
+.water_16 { position: absolute; left: 34.8%; top: 36.2%; width: 1.3%; height: 57.1%; }
+.water_17 { position: absolute; left: 36.0%; top: 36.2%; width: 4.0%; height: 3.9%; }
+.water_18 { position: absolute; left: 45.6%; top: 40.0%; width: 7.3%; height: 53.3%; }
+.water_19 { position: absolute; left: 42.8%; top: 43.0%; width: 1.9%; height: 10.4%; }
+.water_20 { position: absolute; left: 44.6%; top: 43.0%; width: 1.1%; height: 30.8%; }
+.water_21 { position: absolute; left: 40.6%; top: 52.2%; width: 0.8%; height: 1.2%; }
+.water_22 { position: absolute; left: 40.6%; top: 53.3%; width: 4.1%; height: 40.0%; }
+.water_23 { position: absolute; left: 39.9%; top: 75.7%; width: 0.8%; height: 4.8%; }
+.water_24 { position: absolute; left: 44.6%; top: 75.7%; width: 1.1%; height: 17.6%; }
+.water_25 { position: absolute; left: 36.0%; top: 76.9%; width: 2.0%; height: 3.6%; }
+.water_26 { position: absolute; left: 36.0%; top: 80.4%; width: 4.7%; height: 10.1%; }
+.water_27 { position: absolute; left: 33.6%; top: 88.2%; width: 1.3%; height: 5.1%; }
+.water_28 { position: absolute; left: 36.0%; top: 90.4%; width: 0.7%; height: 2.9%; }
+.water_29 { position: absolute; left: 37.9%; top: 90.4%; width: 2.8%; height: 2.9%; }
+.water_30 { position: absolute; left: 42.8%; top: 43.0%; width: 2.9%; height: 30.8%; }
+.water_31 { position: absolute; left: 42.8%; top: 73.7%; width: 1.9%; height: 2.1%; }
+.water_32 { position: absolute; left: 42.8%; top: 75.7%; width: 2.9%; height: 17.6%; }
+.wintertree_1 { position: absolute; left: 67.5%; top: 68.6%; width: 12.5%; height: 14.6%; }
+.wintertree_2 { position: absolute; left: 65.9%; top: 69.9%; width: 1.7%; height: 14.3%; }
+.wintertree_3 { position: absolute; left: 67.5%; top: 83.1%; width: 6.2%; height: 1.1%; }
+.wintertree_4 { position: absolute; left: 74.6%; top: 83.1%; width: 5.4%; height: 1.1%; }
+.wintertree_5 { position: absolute; left: 72.3%; top: 62.2%; width: 2.4%; height: 4.4%; }
+.wintertree_6 { position: absolute; left: 72.3%; top: 62.2%; width: 2.8%; height: 6.5%; }
+.wintertree_7 { position: absolute; left: 74.6%; top: 64.4%; width: 0.7%; height: 2.2%; }
+.wintertree_8 { position: absolute; left: 66.9%; top: 66.5%; width: 13.1%; height: 16.7%; }
+.wintertree_9 { position: absolute; left: 65.9%; top: 69.9%; width: 1.1%; height: 13.3%; }
+.wintertree_10 { position: absolute; left: 65.9%; top: 83.1%; width: 7.8%; height: 1.1%; }
+
+.people_car_1 { position: absolute; left: 17.1%; top: 64.2%; width: 3.1%; height: 9.7%; }
+.people_car_2 { position: absolute; left: 29.2%; top: 57.8%; width: 2.9%; height: 8.7%; }
+.people_door { position: absolute; left: 41.7%; top: 59.3%; width: 19.8%; height: 23.4%; }
+.people_water { position: absolute; left: 53.1%; top: 13.0%; width: 14.6%; height: 27.8%; }
+.people_fall { position: absolute; left: 75.0%; top: 27.8%; width: 10.9%; height: 21.9%; }
+.people_under { position: absolute; left: 29.2%; top: 21.3%; width: 18.7%; height: 17.9%; }
+.people_littlesnow { position: absolute; left: 8.3%; top: 11.1%; width: 13.8%; height: 31.4%; }
+.people_wintertree_1 { position: absolute; left: 68.1%; top: 66.6%; width: 5.3%; height: 16.5%; }
+.people_wintertree_2 { position: absolute; left: 81.8%; top: 68.9%; width: 4.0%; height: 13.0%; }
+.people_wintertree_3 { position: absolute; left: 88.4%; top: 70.6%; width: 2.9%; height: 11.6%; }
+
+.small_car_1 { position: absolute; left: 3.2%; top: 78.4%; width: 0.3%; height: 1.9%; }
+.small_car_2 { position: absolute; left: 4.6%; top: 77.2%; width: 0.4%; height: 1.7%; }
+.small_door { position: absolute; left: 10.4%; top: 59.3%; width: 3.6%; height: 6.6%; }
+.small_water { position: absolute; left: 41.8%; top: 59.6%; width: 1.8%; height: 5.3%; }
+.small_fall { position: absolute; left: 56.2%; top: 43.3%; width: 1.1%; height: 3.5%; }
+.small_under { position: absolute; left: 74.9%; top: 54.7%; width: 3.4%; height: 5.0%; }
+.small_littlesnow { position: absolute; left: 89.1%; top: 43.8%; width: 1.4%; height: 5.1%; }
+.small_wintertree_1 { position: absolute; left: 72.8%; top: 66.3%; width: 0.4%; height: 2.2%; }
+.small_wintertree_2 { position: absolute; left: 74.0%; top: 66.6%; width: 0.3%; height: 1.7%; }
+.small_wintertree_3 { position: absolute; left: 74.6%; top: 66.9%; width: 0.2%; height: 1.5%; }
+
+@media screen and (min-aspect-ratio: 16/9) {
+    .index {
+        width: 177.8vh;
+        height: 100vh;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (min-aspect-ratio: 3000/1080) {
+    .stage {
+        width: 277.8vh;
+        height: 100vh;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .find a img {
+        transform: scale(2);
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .index {
+        width: 100vw;
+        height: auto;
+        padding: 4vw 0;
+        text-align: center;
+    }
+
+    .index .bg {
+        display: none;
+    }
+
+    .index a img {
+        position: static;
+        width: auto;
+        height: 28vh;
+        margin: 2vw;
+        vertical-align: middle;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .find a img {
+        transform: scale(3);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .index a img {
+        display: block;
+        height: 30vh;
+        max-width: 80vw;
+        margin: 6vw auto;
+    }
+
+    .find a img {
+        transform: scale(6);
+    }
+}
